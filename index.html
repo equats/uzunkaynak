@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uzunlar Kaynak | Modern Çelik & Çatı Çözümleri</title>
+    <meta name="description"
+        content="Uzunlar Kaynak - Profesyonel kaynak, çatı ve doğalgaz işleri. Modern ve güvenilir endüstriyel çözümler.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- GSAP for Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-content">
+            <span class="loader-text">UZUNLAR</span>
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-uzn">UZN</span>
+                <span class="logo-text">UZUNLAR KAYNAK</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-i18n="nav_home">Ana Sayfa</a></li>
+                <li><a href="#about" data-i18n="nav_about">Hakkımızda</a></li>
+                <li><a href="#services" data-i18n="nav_services">Hizmetler</a></li>
+                <li><a href="#projects" data-i18n="nav_projects">Projeler</a></li>
+                <li><a href="#contact" data-i18n="nav_contact">İletişim</a></li>
+                <li class="mobile-cta-item"><a href="tel:+905413607834" class="btn-primary" data-i18n="btn_quote">Teklif
+                        Al</a></li>
+            </ul>
+            <div class="nav-cta">
+                <div class="lang-switcher">
+                    <button class="lang-btn active" data-lang="tr">TR</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                </div>
+                <a href="tel:+905413607834" class="btn-primary" data-i18n="btn_quote">Teklif Al</a>
+            </div>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="overlay"></div>
+                <div class="noise-overlay"></div>
+            </div>
+
+            <div class="hero-decoration">
+                <span class="hero-number">01</span>
+                <div class="hero-line"></div>
+            </div>
+
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-main">
+                        <div class="hero-tag reveal-text">
+                            <span data-i18n="hero_tag">Sektörün Güçlü Eli</span>
+                        </div>
+                        <h1 class="hero-title reveal-text" data-i18n="hero_title">
+                            <span class="outline-text">Metali</span> Sanata<br>
+                            Yapıları <span class="highlight">Güvene</span><br>
+                            <span class="bold-text">Dönüştürüyoruz.</span>
+                        </h1>
+                        <p class="hero-desc reveal-text" data-i18n="hero_desc">
+                            2003'ten beri demiri ilmek ilmek işliyor, modern mimariyle sağlamlığı tek bir potada
+                            eritiyoruz.
+                        </p>
+                        <div class="hero-actions reveal-text">
+                            <a href="#projects" class="btn-modern">
+                                <span data-i18n="hero_btn_projects">Projeleri Keşfet</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <a href="tel:+905413607834" class="btn-outline-modern">
+                                <i class="fas fa-phone"></i>
+                                <span data-i18n="hero_btn_contact">İletişime Geç</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-footer">
+                <div class="scroll-indicator">
+                    <div class="mouse-wheel"></div>
+                    <span data-i18n="hero_scroll">KEŞFET</span>
+                </div>
+                <div class="social-vertical">
+                    <a href="#">INSTAGRAM</a>
+                    <a href="#">FACEBOOK</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h2 class="counter">2003</h2>
+                        <p data-i18n="stats_founded">Kuruluş Yılı</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2 class="counter">20+</h2>
+                        <p data-i18n="stats_exp">Yıllık Tecrübe</p>
+                    </div>
+                    <div class="stat-item">
+                        <h2 class="counter">100%</h2>
+                        <p data-i18n="stats_satisfaction">Müşteri Memnuniyeti</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-content">
+                        <div class="section-header align-left">
+                            <h5 data-i18n="about_subtitle">BİZ KİMİZ?</h5>
+                            <h2 data-i18n="about_title">Hakkımızda – <span class="highlight-alt">Uzunlar Kaynak</span>
+                            </h2>
+                        </div>
+                        <p class="about-text" data-i18n="about_text_1">
+                            Uzunlar Kaynak, 2003 yılından bu yana kaynak işleri, demir kaynak, çelik konstrüksiyon,
+                            doğalgaz tesisatı, çatı yapımı ve kapı sistemleri alanlarında profesyonel hizmet
+                            sunmaktadır. Yılların verdiği tecrübe ile hem bireysel hem de kurumsal müşterilerimize
+                            güvenilir, sağlam ve uzun ömürlü çözümler üretmekteyiz.
+                        </p>
+                        <p class="about-text" data-i18n="about_text_2">
+                            Firmamız; demir kaynak işleri, çelik konstrüksiyon, bahçe kapısı, çelik kapı, otomatik kapı
+                            sistemleri, sandviç panel çatı, doğalgaz tesisatı, kombi ve
+                            kalorifer tesisatı gibi geniş bir hizmet yelpazesiyle faaliyet göstermektedir. Tüm
+                            projelerde kaliteli malzeme kullanımı ve profesyonel işçilik önceliğimizdir.
+                        </p>
+                        <p class="about-text" data-i18n="about_text_3">
+                            Uzunlar Kaynak olarak, müşteri memnuniyetini merkezine alan hizmet anlayışımız sayesinde,
+                            projeleri zamanında ve eksiksiz teslim ediyoruz. Her işe, bulunduğu yapının ihtiyaçlarını
+                            analiz ederek başlıyor; estetik, güvenlik ve dayanıklılığı bir arada sunan çözümler
+                            geliştiriyoruz.
+                        </p>
+                        <div class="about-features">
+                            <div class="feat-item"><i class="fas fa-check-double"></i> <span
+                                    data-i18n="about_feat_exp">20+ Yıllık Tecrübe</span></div>
+                            <div class="feat-item"><i class="fas fa-certificate"></i> <span
+                                    data-i18n="about_feat_pro">Profesyonel İşçilik</span></div>
+                            <div class="feat-item"><i class="fas fa-shield-alt"></i> <span
+                                    data-i18n="about_feat_warranty">Garantili Çözümler</span></div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="modern-title-card">
+                            <span class="bg-outline-text">2003</span>
+                            <div class="card-content">
+                                <h3 data-i18n="about_card_exp_years">21 Yıllık</h3>
+                                <h2 data-i18n="about_card_title">Sektörel<br>Liderlik</h2>
+                                <p data-i18n="about_card_desc">Güven ve Kaliteyle İnşa Edilen Yıllar</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Additional texts for context inside container if needed -->
+                <div class="about-bottom-text">
+                    <p data-i18n="about_bottom_1">2003 yılından bugüne kadar edindiğimiz sektör tecrübesiyle, kaynak
+                        ustası, doğalgaz ustası
+                        ve kapı imalatı alanlarında güvenilir bir marka olmayı başardık. Gelişen teknoloji ve
+                        yenilenen yapı standartlarını yakından takip ederek, hizmet kalitemizi her geçen gün daha da
+                        ileri taşıyoruz.</p>
+                    <p data-i18n="about_bottom_2">Uzunlar Kaynak, sağlam işçilik, uygun fiyat ve uzun ömürlü çözümler
+                        arayanlar için doğru
+                        adrestir. Bugüne kadar olduğu gibi, gelecekte de kaliteli hizmet anlayışımızla yanınızda olmaya
+                        devam edeceğiz.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <div class="section-header" style="max-width: 600px; text-align: left; margin-bottom: 100px;">
+                    <span class="service-number" data-i18n="service_section_subtitle">HİZMETLERİMİZ</span>
+                    <h2 style="font-size: 3.5rem; line-height: 1.1; font-weight: 800; color: white;"
+                        data-i18n="service_section_title">Uzmanlık <br><span
+                            style="color: var(--primary);">Alanlarımız</span></h2>
+                    <p style="margin-top: 30px; font-size: 1.1rem; color: var(--text-dim);"
+                        data-i18n="service_section_desc">Endüstriyel tesisler, modern
+                        yapılar ve hassas işçilik gerektiren tüm metal çözümlerinde yanınızdayız.</p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card" data-service="demir-kaynak">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">01</span>
+                            <div class="service-icon"><i class="fas fa-plug-circle-bolt"></i></div>
+                            <h3>Demir Kaynak <br>İşleri</h3>
+                            <p>Endüstriyel tesisler ve yapılar için yüksek dayanımlı teknik kaynak çözümleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="celik-konstruksiyon">
+                        <img src="https://images.unsplash.com/photo-1549443165-175ecbcc271e?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">02</span>
+                            <div class="service-icon"><i class="fas fa-building-columns"></i></div>
+                            <h3>Çelik <br>Konstrüksiyon</h3>
+                            <p>Modern fabrikalar ve depolar için güvenli, esnek çelik yapı iskeletleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="dogalgaz-tesisat">
+                        <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">03</span>
+                            <div class="service-icon"><i class="fas fa-fire-burner"></i></div>
+                            <h3>Doğalgaz <br>Tesisatı</h3>
+                            <p>İGDAŞ standartlarında, sızdırmazlık garantili güvenli borulama hatları.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="kombi-montaj">
+                        <img src="https://images.unsplash.com/photo-1585338048601-52a129339e08?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">04</span>
+                            <div class="service-icon"><i class="fas fa-gears"></i></div>
+                            <h3>Kombi <br>Montajı</h3>
+                            <p>Enerji verimliliğini artıran her marka kombi kurulum ve montaj hizmeti.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="kalorifer-tesisat">
+                        <img src="https://images.unsplash.com/photo-1517646331032-9e8563c520a1?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">05</span>
+                            <div class="service-icon"><i class="fas fa-faucet-drip"></i></div>
+                            <h3>Kalorifer <br>Tesisatı</h3>
+                            <p>Mekânlarınızda dengeli ısı dağılımı sağlayan modern tesisat sistemleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="cati-yapimi">
+                        <img src="https://images.unsplash.com/photo-1635424710928-0544e8512eae?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">06</span>
+                            <div class="service-icon"><i class="fas fa-house-chimney"></i></div>
+                            <h3>Çatı <br>Yapımı</h3>
+                            <p>Uzun ömürlü ve hava şartlarına tam dayanımlı çatı kurulum ve kaplamaları.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="sandvic-panel">
+                        <img src="https://images.unsplash.com/photo-1503387762-592dea58ef23?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">07</span>
+                            <div class="service-icon"><i class="fas fa-sheet-plastic"></i></div>
+                            <h3>Sandviç <br>Panel</h3>
+                            <p>Endüstriyel mekânlar için yüksek izolasyon öncelikli çatı ve duvar çözümleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="oluk-sistemleri">
+                        <img src="https://images.unsplash.com/photo-1518709414701-d0caf323f669?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">08</span>
+                            <div class="service-icon"><i class="fas fa-water"></i></div>
+                            <h3>Oluk <br>Sistemleri</h3>
+                            <p>Bina temellerini korozyondan koruyan sızdırmaz yağmur tahliye hatları.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="celik-kapi">
+                        <img src="https://images.unsplash.com/photo-1558211583-d28f610b05ed?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">09</span>
+                            <div class="service-icon"><i class="fas fa-door-closed"></i></div>
+                            <h3>Çelik <br>Kapı</h3>
+                            <p>Güçlendirilmiş kilit sistemleriyle donatılmış üst düzey güvenlikli kapılar.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="demir-kapi">
+                        <img src="https://images.unsplash.com/photo-1520626330411-cf063853835c?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">10</span>
+                            <div class="service-icon"><i class="fas fa-door-open"></i></div>
+                            <h3>Demir <br>Kapı</h3>
+                            <p>Bina ve apartman girişleri için ağır hizmet tipi, sağlam metal kapılar.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="bahce-kapisi">
+                        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">11</span>
+                            <div class="service-icon"><i class="fas fa-tree"></i></div>
+                            <h3>Bahçe <br>Kapısı</h3>
+                            <p>Dış mekân estetiğini tamamlayan, hava şartlarına dayanıklı girişler.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="otomatik-kapi">
+                        <img src="https://images.unsplash.com/photo-1623126908029-58cb08a2b272?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">12</span>
+                            <div class="service-icon"><i class="fas fa-gamepad"></i></div>
+                            <h3>Otomatik <br>Kapı</h3>
+                            <p>Hayatınızı kolaylaştıran, hızlı ve emniyet sensörlü geçiş sistemleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="pencere-korkuluk">
+                        <img src="https://images.unsplash.com/photo-1523413363574-c3c44b91967e?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">13</span>
+                            <div class="service-icon"><i class="fas fa-window-restore"></i></div>
+                            <h3>Pencere <br>Korkuluk</h3>
+                            <p>Güvenliğinizi estetikle harmanlayan dekoratif pencere demiri uygulamaları.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="merdiven-korkuluk">
+                        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">14</span>
+                            <div class="service-icon"><i class="fas fa-stairs"></i></div>
+                            <h3>Merdiven <br>Korkuluk</h3>
+                            <p>İç ve dış mekân merdivenlerinde güvenli ve şık tutunma bariyerleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="balkon-korkuluk">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">15</span>
+                            <div class="service-icon"><i class="fas fa-border-all"></i></div>
+                            <h3>Balkon <br>Korkuluğu</h3>
+                            <p>Bina cephelerine değer katan, sağlam ve minimalist balkon çözümleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="service-card" data-service="garaj-kapisi">
+                        <img src="https://images.unsplash.com/photo-1554446422-d05db23719d2?auto=format&fit=crop&q=80&w=800"
+                            class="service-bg-img">
+                        <div class="service-card-top">
+                            <span class="service-number">16</span>
+                            <div class="service-icon"><i class="fas fa-car-side"></i></div>
+                            <h3>Garaj <br>Kapısı</h3>
+                            <p>Araç güvenliğiniz için ağır hizmet tipi, hızlı açılır bariyer sistemleri.</p>
+                        </div>
+                        <div class="service-card-bottom">
+                            <a href="#" class="service-link" data-i18n="service_btn_inspect">İncele <i
+                                    class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Service Detail Modal (Upgraded V2) -->
+        <div id="serviceModal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-image">
+                    <img id="modalImgTag" src="" alt="Hizmet Görseli"
+                        style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modalTitle" style="font-size: 2.5rem; margin-bottom: 20px;">Hizmet Detayı</h2>
+                    <p id="modalDesc" style="font-size: 1.1rem; line-height: 1.7; color: var(--text-dim);">Açıklama
+                        yükleniyor...</p>
+                    <div id="modalFeatures" class="modal-features">
+                        <!-- Features injected via JS -->
+                    </div>
+                    <div class="modal-cta" style="display: flex; gap: 20px; margin-top: 30px;">
+                        <a href="https://wa.me/905413607834" target="_blank" class="btn btn-primary"
+                            style="display: flex; align-items: center; gap: 10px; padding: 15px 30px;">
+                            <i class="fab fa-whatsapp"></i> <span data-i18n="modal_quote">Teklif Al</span>
+                        </a>
+                        <a href="tel:+905413607834" class="btn"
+                            style="border: 1px solid rgba(255,255,255,0.2); display: flex; align-items: center; gap: 10px; padding: 15px 30px;">
+                            <i class="fas fa-phone"></i> <span data-i18n="modal_call">Hemen Ara</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 data-i18n="projects_title">Öne Çıkan Projelerimiz</h2>
+                    <p data-i18n="projects_desc">Türkiye genelinde tamamladığımız nitelikli projelerden bazıları.</p>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=1974&auto=format&fit=crop"
+                            alt="Endüstriyel Kaynak">
+                        <div class="project-info">
+                            <h4>Çelik Konstrüksiyon Fabrika</h4>
+                            <span>Kaynak & Montaj</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=2069&auto=format&fit=crop"
+                            alt="Çatı Kaplama">
+                        <div class="project-info">
+                            <h4>Modern Villa Çatı Kaplama</h4>
+                            <span>Çatı Sistemleri</span>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?q=80&w=2070&auto=format&fit=crop"
+                            alt="Doğalgaz Tesisatı">
+                        <div class="project-info">
+                            <h4>Site Doğalgaz Altyapısı</h4>
+                            <span>Doğalgaz Tesisatı</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <h5 data-i18n="testimonials_subtitle">REFERANSLARIMIZ</h5>
+                    <h2 data-i18n="testimonials_title">Müşterilerimiz Ne Diyor?</h2>
+                </div>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Fabrikamızın çelik konstrüksiyon işlerini Uzunlar Kaynak'a yaptırdık. İşçilik kalitesi ve
+                            zamanında teslimat gerçekten mükemmel."</p>
+                        <div class="user">
+                            <strong>Ahmet Yılmaz</strong>
+                            <span>Fabrika Sahibi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Evimizin doğalgaz tesisatını ve kombi montajını yaptılar. Oldukça temiz ve profesyonel
+                            çalıştılar, teşekkürler."</p>
+                        <div class="user">
+                            <strong>Mehmet Demir</strong>
+                            <span>Ev Sahibi</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p>"Bahçe kapısı ve ferforje işlerinde çok estetik bir çözüm sundular. Demir işlerinde
+                            güvenebileceğiniz tek adres."</p>
+                        <div class="user">
+                            <strong>Ayşe Kaya</strong>
+                            <span>Mimar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-banner">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 data-i18n="cta_title">Projeniz mi var?</h2>
+                    <p data-i18n="cta_desc">Hemen bizimle iletişime geçin, profesyonel ekibimizle size en uygun çözümü
+                        üretelim.</p>
+                    <a href="tel:+905413607834" class="btn-primary" data-i18n="cta_btn">Bizimle İletişime Geçin</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <div class="logo">
+                        <span class="logo-uzn">UZN</span>
+                        <span class="logo-text">UZUNLAR KAYNAK</span>
+                    </div>
+                    <p data-i18n="footer_desc">Metalin gücünü estetikle birleştiren projeler üretiyoruz. Kaynak, Çatı ve
+                        Doğalgaz alanında öncü
+                        çözümler.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_quick_menu">Hızlı Menü</h4>
+                    <ul>
+                        <li><a href="#home">Ana Sayfa</a></li>
+                        <li><a href="#about">Hakkımızda</a></li>
+                        <li><a href="#services">Hizmetler</a></li>
+                        <li><a href="#projects">Projeler</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 data-i18n="footer_contact_title">İletişim</h4>
+                    <p><i class="fas fa-phone"></i> +90 541 360 78 34</p>
+                    <p><i class="fas fa-envelope"></i> info@uzunlarkaynak.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> İstanbul, Türkiye</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="footer_rights">&copy; 2024 Uzunlar Kaynak. Tüm Hakları Saklıdır.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/905413607834" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span data-i18n="whatsapp_btn">Hızlı Destek</span>
+    </a>
+
+    <!-- Custom Cursor Elements -->
+    <div class="custom-cursor-dot"></div>
+    <div class="custom-cursor-aura"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
