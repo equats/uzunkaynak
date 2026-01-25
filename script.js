@@ -315,7 +315,7 @@ const serviceData = {
             </div>
         `,
         features: [],
-        img: 'https://images.unsplash.com/photo-1621905252507-b352220ad7b4?auto=format&fit=crop&w=1200&q=80'
+        img: 'kombi_kazan_real.jpg'
     },
     'kalorifer-tesisat': {
         title: 'Isıtma & Tesisat',
